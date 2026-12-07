@@ -56,20 +56,20 @@ A personal finance app that turns your financial data into tailored analysis and
 </td>
 <td width="33%" valign="top">
 
-#### 📝 Grammar Cruncher
+#### 📝 [Grammar Cruncher](https://github.com/humanities-ai/Grammar-Cruncher)
 
 Language-learning tool built to bolster student's grammatical expertise, integrates into TDP. Built in collaboration with the University of Florida.
 
-`JavaScript` `private`
+`JavaScript` `public`
 
 </td>
 <td width="33%" valign="top">
 
-#### 🤖 agent-kit
+#### 🤖 [agent-kit](https://github.com/GrossTrevor/agent-kit)
 
 A toolkit of reusable building blocks for AI coding agents.
 
-`MCP` `Skills` `Shell` `private`
+`MCP` `Skills` `Shell` `public`
 
 </td>
 </tr>
